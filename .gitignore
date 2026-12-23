@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+Package.resolved
+__pycache__/
+
+# Never commit recordings, transcripts or models.
+*.wav
+*.caf
+*.m4a
+*.gguf
+*.tsv
+raw*.json

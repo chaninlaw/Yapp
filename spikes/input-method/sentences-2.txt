@@ -1,0 +1,30 @@
+ช่วยสร้าง branch ใหม่จาก main ให้หน่อย
+เปิด pull request แล้วใส่ reviewer ให้ด้วย
+ตอนนี้ build ไม่ผ่าน ช่วยดู log ให้ที
+แก้ type ของ props ใน component นี้ให้ถูก
+endpoint นี้ส่ง response ช้าเกินสองวินาที
+เขียน migration เพิ่ม column ในตาราง users
+ย้าย logic นี้ไปไว้ใน custom hook
+ลอง query ตรงจาก database ดูก่อนว่าข้อมูลถูกไหม
+ลบ cache แล้ว restart server ใหม่อีกรอบ
+function นี้ควรเป็น async แล้วใช้ await ตอนเรียก API
+ทำไม state ไม่เปลี่ยนหลังกดปุ่ม submit
+เพิ่ม unit test ให้ครอบคลุม edge case พวกนี้ด้วย
+ช่วยแก้ merge conflict ในไฟล์ config ให้หน่อย
+push ขึ้น staging ก่อน แล้วค่อย deploy ขึ้น production
+อย่าเพิ่ง commit ไฟล์ environment ขึ้นไปนะ
+refactor ส่วน authentication ให้อ่านง่ายขึ้นหน่อย
+container ตัวนี้กิน memory เยอะผิดปกติ
+เพิ่ม index ให้ตารางนี้ query จะได้เร็วขึ้น
+หน้า dashboard มัน re-render ทุกครั้งที่พิมพ์
+rollback ไปก่อน เดี๋ยวค่อยหา root cause กัน
+เช็ก permission ของ token ก่อนเรียก webhook
+rebase เสร็จแล้ว force push ได้เลย
+เดี๋ยวขอคิดดูก่อน แล้วจะตอบกลับตอนเย็น
+ข้อความนี้อ่านแล้วงง ช่วยเขียนใหม่ให้สั้นลงหน่อย
+วันศุกร์นี้ไม่ว่าง เลื่อนไปสัปดาห์หน้าได้ไหม
+สรุปให้ฟังหน่อยว่าเมื่อวานเราทำอะไรไปบ้าง
+add a loading state to the submit button
+why does this function return undefined
+update the README and open a pull request
+the tests pass locally but fail in CI

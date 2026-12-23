@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.chaninlaw.inputmethod.YappSpike</string>
+<key>CFBundleName</key><string>YappSpike</string>
+<key>CFBundleDisplayName</key><string>Yapp Spike</string>
+<key>CFBundleExecutable</key><string>YappSpike</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>LSUIElement</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>InputMethodType</key><string>palette</string>
+<key>InputMethodConnectionName</key><string>YappSpike_1_Connection</string>
+<key>InputMethodServerControllerClass</key><string>YappInputController</string>
+<key>TISInputSourceID</key><string>com.chaninlaw.inputmethod.YappSpike</string>
+<key>ComponentInvisibleInSystemUI</key><true/>
+<key>TISIntendedLanguage</key><string>th</string>
+<key>tsInputMethodIconFileKey</key><string>icon.tiff</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>NSMicrophoneUsageDescription</key><string>Yapp Spike turns your speech into text on this Mac. Audio is not saved or sent anywhere.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Yapp Spike turns your speech into text on this Mac.</string>
+</dict></plist>

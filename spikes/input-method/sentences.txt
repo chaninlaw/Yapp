@@ -1,0 +1,10 @@
+อยากให้ commit, push และเปิด PR
+ช่วย refactor function นี้แล้วเขียน test เพิ่มให้หน่อย
+deploy ขึ้น server แล้ว API มัน error
+merge branch นี้เข้า main ได้เลย
+ช่วย review PR นี้ให้หน่อย
+component นี้ re-render บ่อยเกินไป
+query database ช้ามาก ลองใส่ cache ดู
+พรุ่งนี้บ่ายสองประชุมกันที่ออฟฟิศนะ
+rebase จาก main ก่อนแล้วค่อย push
+fix the bug and run the tests again
