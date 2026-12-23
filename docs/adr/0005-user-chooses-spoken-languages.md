@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 ---
 
 # The user chooses their Spoken Languages
